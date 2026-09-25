@@ -1,6 +1,6 @@
 # Halo semua! Saya AHMAD AZZURI PAKALESSY 👋
 
-### 🎓 Mahasiswa Informatika (Semester 2)
+### 🎓 Mahasiswa Informatika (Semester 3)
 Saya seorang pembelajar yang sedang fokus mendalami dasar-dasar pemrograman dan algoritma.
 
 - 🔭 **Sedang mengerjakan:** 
